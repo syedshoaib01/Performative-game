@@ -1,0 +1,17 @@
+h2{
+    text-align:center;
+}
+.button{
+  position: absolute;
+  transition: 2s;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 3rem;
+  width: 7rem;
+  font-size: 1.5rem;
+  border-radius: 5px;
+  border: none;
+  box-shadow: 1px 1px 5px black;
+  background-color: rgb(176, 12, 241);
+}
